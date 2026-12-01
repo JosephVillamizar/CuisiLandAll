@@ -1,0 +1,18 @@
+CuisiLand para Windows
+======================
+
+Cómo abrirlo
+1. Copia CuisiLand.exe en el computador (escritorio, USB o una carpeta).
+2. Doble clic en CuisiLand.exe. El juego se abre en su propia ventana.
+3. La primera vez Windows puede mostrar "Windows protegió su PC".
+   Haz clic en "Más información" y luego en "Ejecutar de todas formas".
+
+Requisitos
+- Windows 10 u 11 de 64 bits.
+- Microsoft Edge WebView2 Runtime (ya viene en Windows 11 y en casi todos los Windows 10).
+  Si falta, el juego se abre en el navegador y aparece un aviso.
+- No necesita instalación ni Java. No necesita internet.
+
+Progreso
+- Se guarda en este computador, en la carpeta %LOCALAPPDATA%\CuisiLand.
+- El botón Salir del juego borra el progreso.
